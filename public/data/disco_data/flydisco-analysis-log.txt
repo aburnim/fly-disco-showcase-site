@@ -1,0 +1,285 @@
+Warning: X does not support locale en_US.UTF-8
+Using 4 thread(s) on compute node.
+
+
+
+
+
+****************************************************
+Running FlyDiscoPipeline() on 2023-09-19 at 22:01:46
+****************************************************
+
+Matlab version:
+9.14.0.2206163 (R2023a)
+
+FlyDiscoAnalysis repository state:
+Source repo:
+/groups/branson/home/bransonlab/FlyDiscoAnalysis
+
+Git commit hash:
+2160d9331ba3932d8e7e0df169b37dcf4b56bbcb
+
+Git submodule status:
+ 82a719dfcbdacc07854cc56e1043e7508c9868d3 APT (v2.0-4065-g82a719df)
+ 952a066a933d9fba74c972e8028baa93b446f9c5 FlyTracker (v1.1.1)
+ 32b31cd86f57070af3e3c8bc3aa2ae26863e7802 JAABA (v0.6.0-227-g32b31cd8)
+ 56482dfebdb9f29d6c76058cda379da59b2da4c0 tmt (release_1.17-72-g56482df)
+ 6e69da4352c2ad67f8c7e327914929be686832d4 tpt (heads/main)
+
+
+Git remote info:
+origin	https://github.com/kristinbranson/FlyDiscoAnalysis (fetch)
+origin	https://github.com/kristinbranson/FlyDiscoAnalysis (push)
+
+
+Git status:
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+
+Git log:
+* 2160d93 (HEAD -> main, tag: v2.0.8, origin/main, origin/HEAD) Added retry to get_bjobs_lines(), changed bqueue_type::run() interval to 20 s
+* 8d4a6a2 (tag: v2.0.7) main: Switched Transfero glue script to running Matlab 2023a
+* 6971d20 (tag: v2.0.6) main: Put the up-down flip back in to registration, ctrax image display
+*   f2974d8 main: Merge branch 'harmonize-outputs'
+|\  
+| * 4b1aa2b (origin/harmonize-outputs) harmonize-outputs: Added flytrackerbgstr to all the dataloc_params.txt files for 'current' settings folders
+| * 4186e01 harmonize-outputs: Fixed new warnings, y axis tick labels not clipped in LED registration image
+| * 43f87e5 harmonize-outputs: Made flytrackerbgstr mandatory in settings dataloc_params.txt.
+| * 11e3ef7 harmonize-outputs: Add image outputs are now in same orientation, which matches playfmf()
+| * 11dfade (origin/unrock-the-boat) unrock-the-boat: Minor streamlining
+| * 2761082 unrock-the-boat: Better comment
+
+
+Settings folder repository state:
+Source repo:
+/groups/branson/home/bransonlab/BransonFlyDiscoSettings/settings
+
+Git commit hash:
+ca24f783475b7143bf1710a75a0ea5d613106743
+
+Git submodule status:
+
+
+Git remote info:
+origin	https://github.com/kristinbranson/BransonFlyDiscoSettings.git (fetch)
+origin	https://github.com/kristinbranson/BransonFlyDiscoSettings.git (push)
+
+
+Git status:
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+
+Git log:
+* ca24f78 (HEAD -> main, origin/main, origin/HEAD) update settings dir to use flytracker bkgrd image in registration
+* 40de123 updated VNC and VNC2 current APT singularity for the cluster update
+* c23c3ce fixed jaaba_classifer typo
+* 36f1953 syncing setting dir updates and adding new walk classifier
+* 5d1c8d7 minor update to lbl tracker file - not retrained
+* 00bf4da adding apt and apt results movie to VNC2 settings directory
+* e9e2de0 adding untracked files uncovered when repos moved; Migrated changes made to FlyDiscoAnalysis/settings/20220913_flybubble_LED_VNC2 after the settings dir split over to here.
+* 9ce2749 new settings directories adding JAABA Walk classification
+* 18346bc AmpRec setting dir upates
+* 3ba8b5a updated README
+
+
+Settings values in FlyDiscoPipeline():
+  settingsdir: '/groups/branson/home/bransonlab/BransonFlyDiscoSettings/settings'
+  analysis_protocol: 'current_non_olympiad_dickson_VNC2'
+  doautomaticchecksincoming: 'force'
+  doflytracking: 'on'
+  doregistration: 'on'
+  doledonoffdetection: 'on'
+  dosexclassification: 'on'
+  docomputeperframefeatures: 'on'
+  docomputeperframestats: 'off'
+  docomputehoghofperframefeatures: 'off'
+  dojaabadetect: 'on'
+  doplotperframestats: 'off'
+  domakectraxresultsmovie: 'on'
+  doapt: 'on'
+  domakeaptresultsmovie: 'on'
+  doautomaticcheckscomplete: 'off'
+
+Canonical path to analysis protocol folder is:
+  /groups/branson/home/bransonlab/BransonFlyDiscoSettings/settings/20230907_flybubble_LED_VNC2
+
+Canonical path to experiment folder is:
+  /groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622
+
+Running incoming automatic checks...
+Saving debug info to file /groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/automatic_checks_incoming_info.mat...
+success = 1
+No error or warning messages.
+Running JAABADetect...
+Opening project /groups/branson/home/bransonlab/JAABAProjectFiles/FlyBubble/Walk_RM.jab...
+Setting window feature names...
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 8 workers.
+Skipping experiment 1 for behavior Walk, predictions already exist
+Opening project /groups/branson/home/bransonlab/JAABAProjectFiles/FlyBubble/Walk2p1.jab...
+Setting window feature names...
+Skipping experiment 1 for behavior Walk2, predictions already exist
+Analysis pipeline completed!
+
+
+
+
+
+**************************************************************************************
+Running FlyDiscoPipeline() with caboose-appropriate settings on 2023-09-19 at 22:04:51
+**************************************************************************************
+
+Matlab version:
+9.14.0.2206163 (R2023a)
+
+FlyDiscoAnalysis repository state:
+Source repo:
+/groups/branson/home/bransonlab/FlyDiscoAnalysis
+
+Git commit hash:
+2160d9331ba3932d8e7e0df169b37dcf4b56bbcb
+
+Git submodule status:
+ 82a719dfcbdacc07854cc56e1043e7508c9868d3 APT (v2.0-4065-g82a719df)
+ 952a066a933d9fba74c972e8028baa93b446f9c5 FlyTracker (v1.1.1)
+ 32b31cd86f57070af3e3c8bc3aa2ae26863e7802 JAABA (v0.6.0-227-g32b31cd8)
+ 56482dfebdb9f29d6c76058cda379da59b2da4c0 tmt (release_1.17-72-g56482df)
+ 6e69da4352c2ad67f8c7e327914929be686832d4 tpt (heads/main)
+
+
+Git remote info:
+origin	https://github.com/kristinbranson/FlyDiscoAnalysis (fetch)
+origin	https://github.com/kristinbranson/FlyDiscoAnalysis (push)
+
+
+Git status:
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+
+Git log:
+* 2160d93 (HEAD -> main, tag: v2.0.8, origin/main, origin/HEAD) Added retry to get_bjobs_lines(), changed bqueue_type::run() interval to 20 s
+* 8d4a6a2 (tag: v2.0.7) main: Switched Transfero glue script to running Matlab 2023a
+* 6971d20 (tag: v2.0.6) main: Put the up-down flip back in to registration, ctrax image display
+*   f2974d8 main: Merge branch 'harmonize-outputs'
+|\  
+| * 4b1aa2b (origin/harmonize-outputs) harmonize-outputs: Added flytrackerbgstr to all the dataloc_params.txt files for 'current' settings folders
+| * 4186e01 harmonize-outputs: Fixed new warnings, y axis tick labels not clipped in LED registration image
+| * 43f87e5 harmonize-outputs: Made flytrackerbgstr mandatory in settings dataloc_params.txt.
+| * 11e3ef7 harmonize-outputs: Add image outputs are now in same orientation, which matches playfmf()
+| * 11dfade (origin/unrock-the-boat) unrock-the-boat: Minor streamlining
+| * 2761082 unrock-the-boat: Better comment
+
+
+Settings folder repository state:
+Source repo:
+/groups/branson/home/bransonlab/BransonFlyDiscoSettings/settings
+
+Git commit hash:
+ca24f783475b7143bf1710a75a0ea5d613106743
+
+Git submodule status:
+
+
+Git remote info:
+origin	https://github.com/kristinbranson/BransonFlyDiscoSettings.git (fetch)
+origin	https://github.com/kristinbranson/BransonFlyDiscoSettings.git (push)
+
+
+Git status:
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+
+Git log:
+* ca24f78 (HEAD -> main, origin/main, origin/HEAD) update settings dir to use flytracker bkgrd image in registration
+* 40de123 updated VNC and VNC2 current APT singularity for the cluster update
+* c23c3ce fixed jaaba_classifer typo
+* 36f1953 syncing setting dir updates and adding new walk classifier
+* 5d1c8d7 minor update to lbl tracker file - not retrained
+* 00bf4da adding apt and apt results movie to VNC2 settings directory
+* e9e2de0 adding untracked files uncovered when repos moved; Migrated changes made to FlyDiscoAnalysis/settings/20220913_flybubble_LED_VNC2 after the settings dir split over to here.
+* 9ce2749 new settings directories adding JAABA Walk classification
+* 18346bc AmpRec setting dir upates
+* 3ba8b5a updated README
+
+
+Settings values in FlyDiscoPipeline():
+  settingsdir: '/groups/branson/home/bransonlab/BransonFlyDiscoSettings/settings'
+  analysis_protocol: 'current_non_olympiad_dickson_VNC2'
+  doautomaticchecksincoming: 'off'
+  doflytracking: 'off'
+  doregistration: 'off'
+  doledonoffdetection: 'off'
+  dosexclassification: 'off'
+  docomputeperframefeatures: 'off'
+  docomputeperframestats: 'off'
+  docomputehoghofperframefeatures: 'off'
+  dojaabadetect: 'off'
+  doplotperframestats: 'off'
+  domakectraxresultsmovie: 'off'
+  doapt: 'off'
+  domakeaptresultsmovie: 'off'
+  doautomaticcheckscomplete: 'force'
+
+Canonical path to analysis protocol folder is:
+  /groups/branson/home/bransonlab/BransonFlyDiscoSettings/settings/20230907_flybubble_LED_VNC2
+
+Canonical path to experiment folder is:
+  /groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622
+
+Running completion automatic checks...
+Saving debug info to file /groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/automatic_checks_complete_info.mat...
+Stage automaticchecks_complete success = 1
+automaticchecks_complete: No errors, but there were warnings:
+Missing desired file indicator_log.txt
+Finished running FlyDiscoAutomaticChecksComplete at 20230919T220455.
+Analysis pipeline completed!
+Parallel pool using the 'Processes' profile is shutting down.
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@e10u03>
+Subject: Job 132004283: <branson-transfero-30> in cluster <Janelia> Done
+
+Job <branson-transfero-30> was submitted from host <e10u21> by user <bransonlab> in cluster <Janelia> at Tue Sep 19 22:00:15 2023
+Job was executed on host(s) <4*e10u03>, in queue <local>, as user <bransonlab> in cluster <Janelia> at Tue Sep 19 22:00:15 2023
+</groups/branson/home/bransonlab> was used as the home directory.
+</groups/branson/home/bransonlab> was used as the working directory.
+Started at Tue Sep 19 22:00:15 2023
+Terminated at Tue Sep 19 22:05:03 2023
+Results reported at Tue Sep 19 22:05:03 2023
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+/groups/branson/home/bransonlab/FlyDiscoAnalysis/transfero_FlyDiscoPipeline_wrapper_wrapper.py /groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622 bransonlab
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   464.00 sec.
+    Max Memory :                                 10984 MB
+    Average Memory :                             4081.06 MB
+    Total Requested Memory :                     61440.00 MB
+    Delta Memory :                               50456.00 MB
+    Max Swap :                                   -
+    Max Processes :                              16
+    Max Threads :                                658
+    Run time :                                   286 sec.
+    Turnaround time :                            288 sec.
+
+The output (if any) is above this job summary.
+

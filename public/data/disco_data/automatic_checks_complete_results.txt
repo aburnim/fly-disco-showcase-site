@@ -1,0 +1,2 @@
+automated_pf,P
+notes_curation,Missing desired file indicator_log.txt

@@ -1,0 +1,61 @@
+WARNING:tensorflow:From /schtuff/pinned-ampere-env/lib/python3.10/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+WARNING:tensorflow:From /schtuff/pinned-ampere-env/lib/python3.10/site-packages/tensorflow/python/compat/v2_compat.py:107: disable_resource_variables (from tensorflow.python.ops.variable_scope) is deprecated and will be removed in a future version.
+Instructions for updating:
+non-resource variables are not supported in the long term
+INFO:root:APT_interface arguments, as parsed:
+['/tmp/tmp1rwh6yke/multitarget_bubble_training_20210523_allGT_AR_params20210920/20220829T172450_20220829T172450.json', '-type', 'mdn_joint_fpn', '-cache', '/tmp/tmp1rwh6yke', '-name', '20220829T172450', '-log_file', '/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/apt_log.txt', '-err_file', '/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/apt_error.txt', 'track', '-mov', '/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/movie.ufmf', '-trx', '/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/registered_trx.mat', '-out', '/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/apt.trk']
+/schtuff/pinned-ampere-env/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/schtuff/pinned-ampere-env/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/schtuff/pinned-ampere-env/lib/python3.10/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /home/conda/feedstock_root/build_artifacts/pytorch-recipe_1673730874951/work/aten/src/ATen/native/TensorShape.cpp:3190.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+TFRecordDataset not available
+Unbundling the label file.. 
+------------------------------------
+------------------------------------
+
+Tracking using Single Animal GRONe model trained on 2022-08-29 17:24:50
+
+------------------------------------
+------------------------------------
+len(gpu_devices):  1
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@f15u05>
+Subject: Job 130995674: <apt_VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622> in cluster <Janelia> Done
+
+Job <apt_VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622> was submitted from host <e10u21> by user <bransonlab> in cluster <Janelia> at Thu Jul  6 04:50:53 2023
+Job was executed on host(s) <f15u05>, in queue <gpu_rtx>, as user <bransonlab> in cluster <Janelia> at Thu Jul  6 04:50:53 2023
+</groups/branson/home/bransonlab> was used as the home directory.
+</groups/branson/home/bransonlab/FlyDiscoAnalysis> was used as the working directory.
+Started at Thu Jul  6 04:50:53 2023
+Terminated at Thu Jul  6 07:20:33 2023
+Results reported at Thu Jul  6 07:20:33 2023
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+singularity exec --nv  -B /groups -B /nrs /groups/branson/bransonlab/apt/sif/apt_20230427_tf211_pytorch113_ampere.sif bash -c 'cd "/groups/branson/home/bransonlab/FlyDiscoAnalysis/APT"/deepnet; python APT_track.py -lbl_file "/groups/branson/bransonlab/DataforAPT/FlyBubble/APTprojects/20220826_Grone_60K_aligned_nslots.lbl" -model_ndx 1 -mov "/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/movie.ufmf" -trx "/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/registered_trx.mat" -out "/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/apt.trk" -log_file "/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/apt_log.txt" -err_file "/groups/branson/bransonlab/flydisco_data/VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622/apt_error.txt"'
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   8954.22 sec.
+    Max Memory :                                 4016 MB
+    Average Memory :                             3416.06 MB
+    Total Requested Memory :                     18432.00 MB
+    Delta Memory :                               14416.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                17
+    Run time :                                   8978 sec.
+    Turnaround time :                            8980 sec.
+
+The output (if any) is above this job summary.
+

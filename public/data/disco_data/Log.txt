@@ -1,0 +1,62 @@
+FlyBowlDataCapture v. RGBLED_0.4.3
+--------------------------------------
+11:13:17: GUI instance 1, writing to E:\flydisco_data\branson.
+11:13:17: Reading FBDC parameters from FlyBowlDataCaptureParams_BIAS_RGB_VNCscreen2_20230504.txt 
+(in C:\Users\bransonk\Documents\FlyBubbleParamFiles)
+11:13:17: Reading line names...
+11:13:20: Read line names from file.
+11:13:20: GUI initialization finished.
+11:13:36: DeviceName = 
+Adaptor_bias___Name_Flea3FL3U313Y3M___Format_F7___DeviceID_1___UniqueID_9ec1282fb5c0abf7fc80464c85d2
+06f4
+11:13:36: Total record time = 390.000000 s
+11:13:36: Video preview started.
+11:14:31: Data read from barcode:
+Line_Name = 'EXT_VGLUT-GAL4'
+Date_Crossed = '20230620T000000'
+Effector = '20XUAS_GtACR_EYFP_3_0135'
+Set_Number = '30'
+RobotID = '3035515'
+Handler_Cross = 'unknown'
+Handler_Sorting = 'unknown'
+Sorting_DateTime = '00000000T000000'
+Handler_Starvation = 'unknown'
+Starvation_DateTime = '00000000T000000'
+11:16:21: Flies loaded.
+11:16:24: Read start temperature 26.400000 and humidity 53.300000 from Precon sensor
+11:16:25: Recorded start temp 26.400000, humid 53.300000
+11:16:25: Experiment name initialized to VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622
+11:16:25: Creating experiment directory 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622
+
+11:16:25: Saved MetaData to file 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622\Metadata.xml.
+11:16:25: Opening E:\tmpdata\FBDC_temperature_20230705T111622873.txt to write temperature stream
+11:16:26: Started recording to file E:\tmpdata\FBDC_movie_20230705T111622873.ufmf.
+11:16:26: Running stimulus experiment:
+11:16:26: 1,0.00,0,0,0,0,0,31.00,2000,2000,1,10000,10,0.00,-2000,0,0,0,0,30.00,150.00
+2,0.00,0,0,0,0,0,65.00,2000,2000,1,10000,10,0.00,-2000,0,0,0,0,0.00,120.00
+3,0.00,0,0,0,0,0,98.00,2000,2000,1,10000,10,0.00,-2000,0,0,0,0,0.00,120.00
+11:22:57: Experiment status when stopped:
+11:22:57: >> 390024,0,0,0,0
+11:23:00: Closed LED controller connection.
+11:23:00: Done running protocol!!
+11:23:01: startLogging -> wrapUpVideo
+11:23:01: Closed LED controller connection.
+11:23:02: Renaming experiment...
+11:23:02: Renaming movie file from E:\tmpdata\FBDC_movie_20230705T111622873_v001.ufmf to 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622\movie.ufmf
+11:23:02: Renaming stimulus timing log file from 
+E:\tmpdata\TmpStimulusTimingLog_20230705T111317637.txt to 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622\StimulusTimingLog.txt
+
+11:23:03: Finished recording. Video file moved from 
+E:\tmpdata\FBDC_movie_20230705T111622873_v001.ufmf to 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622\movie.ufmf.
+11:23:03: Computing Quick Stats (wrapUpVideo)
+11:23:09: Copying metadata file to backup 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622\Metadata.xml.bak
+11:23:09: Saved MetaData to file 
+E:\flydisco_data\branson\VNC2_EXT_VGLUT-GAL4_RigB_20230705T111622\Metadata.xml.
+11:24:24: Renaming experiment...
+11:24:24: Renaming completed by changing directory name.

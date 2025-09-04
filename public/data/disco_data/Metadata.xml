@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<experiment assay="FlyBubbleRGB" exp_datetime="20230705T111622" experimenter="boonek" lab="dickson" protocol="EP_Bubble_v003p9.xlsx" screen_type="non_olympiad_dickson_VNC2" screen_reason="vnc_screen2" data_capture_version="RGBLED_0.4.3" led_protocol="protocolRGBms_locomotion_GtACR_20230508" >
+  <session id="1">
+    <apparatus apparatus_id="RigB__Plate2c__Lid02__BowlA__Camera9ec1282fb5c0abf7fc80464c85d206f4__Computerbeet__HardDriveInternal_E" room="2C.310.1" rig="B" plate="2c" top_plate="02" visual_surround="2" bowl="A" camera="9ec1282fb5c0abf7fc80464c85d206f4" computer="beet" harddrive="Internal_E"/>
+    <flies line="EXT_VGLUT-GAL4" effector="20XUAS_GtACR_EYFP_3_0135" gender="b" cross_date="20230620T000000" flip_date="20230623T000000" hours_starved="17.273020" cross_barcode="258871" flip_used="1" wish_list="30" robot_stock_copy="3035515" num_flies="0">
+      <rearing rearing_protocol="RP_Bubble_v003p2.xlsx" rearing_incubator="1" />
+      <handling handling_protocol="HP_Bubble_v003p1.xlsx" handler_cross="vallanaduv" handler_sorting="minegishir" hours_sorted="91.273020" handler_starvation="minegishir" seconds_shiftflytemp="-1.000000" seconds_fliesloaded="0.999995" num_flies_dead="0" num_flies_damaged="0" />
+    </flies>
+  </session>
+  <environment temperature="26.400000" humidity="53.300000" />
+  <notes_behavioral>None</notes_behavioral>
+  <notes_technical>None</notes_technical>
+  <notes_keyword></notes_keyword>
+  <flag_review>0</flag_review>
+  <flag_redo>0</flag_redo>
+  <flag_aborted>0</flag_aborted>
+  <flag_legacy>0</flag_legacy>
+</experiment>
